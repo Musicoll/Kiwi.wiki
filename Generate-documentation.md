@@ -2,5 +2,5 @@ The documentation can be generated using doxygen. It is generated in directory /
 
 ```shell
 # Execute doxygen from root directory.
-$ Doxygen ./Doc/Doxyfile
+$ Doxygen ./docs/Doxyfile
 ```
