@@ -8,6 +8,8 @@
 
 [[Installation (Linux)]]
 
+[[Compilation]]
+
 # Kiwi Server
 
 [[Running Kiwi Backend]]
