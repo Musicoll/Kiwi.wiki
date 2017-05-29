@@ -22,5 +22,5 @@ $ export KIWI_FLIP_INCLUDE=[flip-dir]/include
 
 # To permanently set environment variables, edit ~/.bash_profile file.
 $ echo export KIWI_FLIP_LIB=[flip-dir]/lib >> ~/.bash_profile
-$ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >>~/.bash_profile
+$ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bash_profile
 ```
