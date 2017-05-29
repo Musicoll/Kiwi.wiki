@@ -1,3 +1,5 @@
+The Kiwi client application needs running API and document session servers to work.
+
 #### Run the Kiwi API server
 
 To run the Node.js server, follow the instructions in the readme.md file of the [kiwi-node-server](https://github.com/Musicoll/kiwi-node-server) repository
