@@ -2,6 +2,8 @@
 
 [[List of Objects]]
 
+[[Changelog]]
+
 # Installation
 
 [[Installation (Mac)]]
