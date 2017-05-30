@@ -1,6 +1,8 @@
-## v0.0.4
+Kiwi follows the [Semantic Versioning Specification](http://semver.org/).
 
-See the list of objects added in the v0.0.4 [here](List-of-Objects).
+## v0.1.0
+
+See the list of objects added in the v0.1.0 [here](List-of-Objects).
 
 ## v0.0.3
 
