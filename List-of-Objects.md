@@ -1,11 +1,11 @@
 | Object          | Alias |                       Description                       | Since  |
 |-----------------|:-----:|---------------------------------------------------------|--------|
-| **newbox**      |       | Empty new box                                           | v0.0.3 |
-| **errorbox**    |       | Error box                                               | v0.0.3 |
-| **plus**        | *+*   | Add two numbers                                         | v0.0.3 |
+| **newbox**      |       | Empty new box                                           | v0.0.2 |
+| **errorbox**    |       | Error box                                               | v0.0.2 |
+| **plus**        | *+*   | Add two numbers                                         | v0.0.1 |
 | **times**       | *\**  | Multiply two numbers                                    | v0.0.3 |
-| **print**       |       | Print messages in the Kiwi console                      | v0.0.3 |
-| **receive**     | *r*   | Receive messages from a sender bound to the same name   | v0.0.3 |
+| **print**       |       | Print messages in the Kiwi console                      | v0.0.1 |
+| **receive**     | *r*   | Receive messages from a sender bound to the same name   | v0.0.2 |
 | **loadmess**    |       | Output arguments as message when the patch is loaded    | v0.0.3 |
 | **delay**       |       | Delay messages as bang                                  | v0.0.4 |
 | **pipe**        |       | Delay any message                                       | v0.0.4 |
