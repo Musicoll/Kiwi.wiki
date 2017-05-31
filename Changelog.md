@@ -32,4 +32,4 @@ See the list of objects added in the v0.0.2 [here](List-of-Objects).
 
 ## v0.0.1
 
-Initial release (not functional).
+First release (not functional).
