@@ -1,7 +1,8 @@
 You can generate binary data for ressources with the `Scripts/ressource.py` script.
 This script takes 2 optional arguments:
- - `-i / --input` : The ressources input directory ("./Ressources/BinaryRes" by default).
- - `-o / --output` : The output directory in which the binary data files will be generated ("./Client/Source/KiwiApp_Ressources" by default).
+ - `-i / --input` : The ressources input directory, Default is `./Ressources/BinaryRes`.
+ - `-o / --output` : The output directory in which the binary data files will be generated,
+ Default is `./Client/Source/KiwiApp_Ressources`.
 
  ex:
 
