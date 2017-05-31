@@ -26,7 +26,7 @@ $ export KIWI_FLIP_INCLUDE=[flip-dir]/include
 
 # To permanently set environment variables edit ~/.bashrc file.
 $ echo export KIWI_FLIP_LIB=[flip-dir]/lib/gcc >> ~/.bashrc
-$ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bashrc >>~/.bash_profile
+$ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bashrc
 ```
 
 Linux build also relies on other external libraries being installed.
