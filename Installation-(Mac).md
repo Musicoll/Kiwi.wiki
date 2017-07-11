@@ -1,3 +1,5 @@
+## On the Master branch:
+
 Mac build uses xcode projects. AppleClang tested version is 7.3.
 
 Install **libcurl 7.52.1** without ssl support. Kiwi build system requires **curl** libraries being installed on mac. You can install **libcurl** in a desired location and refer to it using environment variables. We recommend using our precompiled [libcurl static library](https://github.com/Musicoll/Kiwi/issues/73) attached to our github repository.
@@ -26,3 +28,7 @@ $ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bash_profile
 ```
 
 You should now be able to [compile Kiwi](Compilation).
+
+---
+
+## On the Develop branch:
