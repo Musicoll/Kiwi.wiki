@@ -1,3 +1,5 @@
+## On the Master branch:
+
 Windows build uses Visual Studio 2015 as a project manager. Tested MSVC version is 19.0.
 
 Windows will require the windows sdk being installed. Please go to <a href="https://www.microsoft.com/en-us/download/details.aspx?id=8279">
@@ -25,3 +27,5 @@ $ set KIWI_FLIP_INCLUDE_WIN32=[curl-dir-win32]/include
 $ set KIWI_FLIP_LIB_x64=[curl-dir-x64]/lib/Release/lib/VS2015/x64/Release
 $ set KIWI_FLIP_INCLUDE_x64=[curl-dir-x64]/include
 ```
+
+## On Dev branch:
