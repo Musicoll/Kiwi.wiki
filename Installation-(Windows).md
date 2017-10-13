@@ -41,8 +41,8 @@ Install **boost 1.63.0** without ssl support. Kiwi build system requires **boost
 # extract archive and go to [boost-dir].
 # Build x64 and win32 static library.
 $ ./bootstrap.bat
-$ ./b2 --toolset=msvc-14.0 -j4 --with-system --stage-dir=stage64 architecture=x86 address-model=64 link=static
-$ ./b2 --toolset=msvc-14.0 -j4 --with-system --stage-dir=stage32 architecture=x86 address-model=32 link=static
+$ ./b2 --toolset=msvc-14.0 -j4 --with-system --stagedir=stage64 variant=release architecture=x86 address-model=64 link=static
+$ ./b2 --toolset=msvc-14.0 -j4 --with-system --stagedir=stage32 variant=release architecture=x86 address-model=32 link=static
 
 # You can then define environment variables either locally or go into system setting to enable kiwi build.
 $ set KIWI_BOOST_INLCUDE=[boost-dir]
