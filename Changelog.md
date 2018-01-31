@@ -1,5 +1,20 @@
 Kiwi follows the [Semantic Versioning Specification](http://semver.org/).
 
+## v1.0.0-beta
+
+- Adding graphical objects.
+- Enable collaborative control with object hub.
+- Set of audio and control objects for creating audio processing tools.
+- Improving message semantic with dollar and commas.
+- User management.
+    * Authentication.
+    * Improve user experience workflow.
+- Collaborative environment.
+    * More document metadata.
+    * Search document enabled.
+- Enable patch compatibility between versions.
+- Fix miscellaneous bugs.
+
 ## v0.1.0
 
 - Update the client user interface, change application design (icons, menubars, tootips...)
