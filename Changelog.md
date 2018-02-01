@@ -15,6 +15,8 @@ Kiwi follows the [Semantic Versioning Specification](http://semver.org/).
 - Enable patch compatibility between versions.
 - Fix miscellaneous bugs.
 
+Check out new available objects in v1.0.0-beta [here](List-of-Objects).
+
 ## v0.1.0
 
 - Update the client user interface, change application design (icons, menubars, tootips...)
