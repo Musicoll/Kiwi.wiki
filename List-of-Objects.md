@@ -1,19 +1,19 @@
 | Object          | Alias |                       Description                       | Since  |
 |-----------------|:-----:|---------------------------------------------------------|--------|
-| **<=**          |       | Compare two numbers.                                    | v1.0.0-beta |
-| **<**           |       | Strictly compare two numbers.                           | v1.0.0-beta |
-| **/**           |       | Compute the division of two numbers.                    | v1.0.0-beta |
-| **/**           |       | Compute the division of two numbers.                    | v1.0.0-beta |
-| **-**           |       | Compute the substraction of two numbers.                | v1.0.0-beta |
-| **line~**       |       | Generate an audio ramp signal.                          | v1.0.0-beta |
-| **noise~**      |       | A white noise generator.                                | v1.0.0-beta |
-| **message**     |       | Send messages or list of messages.                      | v1.0.0-beta |
-| **slider**      |       | Graphical slider sending values between 0 and 1.        | v1.0.0-beta |
-| **sah~**        |       | Samples and holds an input signal                       | v1.0.0-beta |
-| **toggle**      |       | A switch button.                                        | v1.0.0-beta |
-| **bang**        |       | Send a bang message.                                    | v1.0.0-beta |
-| **meter~**      |       | A peak amplitude vu meter.                              | v1.0.0-beta |
-| **trigger**     |  *t*  | Trigger events based on received data                   | v1.0.0-beta |
+| **<=**          |       | Compare two numbers.                                    | v1.0.0-b |
+| **<**           |       | Strictly compare two numbers.                           | v1.0.0-b |
+| **/**           |       | Compute the division of two numbers.                    | v1.0.0-b |
+| **/**           |       | Compute the division of two numbers.                    | v1.0.0-b |
+| **-**           |       | Compute the substraction of two numbers.                | v1.0.0-b |
+| **line~**       |       | Generate an audio ramp signal.                          | v1.0.0-b |
+| **noise~**      |       | A white noise generator.                                | v1.0.0-b |
+| **message**     |       | Send messages or list of messages.                      | v1.0.0-b |
+| **slider**      |       | Graphical slider sending values between 0 and 1.        | v1.0.0-b |
+| **sah~**        |       | Samples and holds an input signal                       | v1.0.0-b |
+| **toggle**      |       | A switch button.                                        | v1.0.0-b |
+| **bang**        |       | Send a bang message.                                    | v1.0.0-b |
+| **meter~**      |       | A peak amplitude vu meter.                              | v1.0.0-b |
+| **trigger**     |  *t*  | Trigger events based on received data                   | v1.0.0-b |
 | **newbox**      |       | Empty new box                                           | v0.0.2 |
 | **errorbox**    |       | Error box                                               | v0.0.2 |
 | **+**           |       | Add two numbers                                         | v0.0.1 |
