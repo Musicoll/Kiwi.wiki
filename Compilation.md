@@ -3,7 +3,6 @@ to generate IDE project files. Windows uses visual studio generator, Mac uses xc
 linux configure generates a makefile.
 
 ```shell
-# Configure all platforms (for windows only) and configurations
 $ python ./Scripts/configure.py
 $ python ./Scripts/configure.py --help
 usage: configure.py [-h] [-c {Debug,Release,All}]
