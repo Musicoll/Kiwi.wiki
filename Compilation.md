@@ -17,6 +17,8 @@ using -c argument.
 ```shell
 $ python ./Scripts/build.py -c Release
 ```
+For further information on the arguments
+```
 $ python ./Scripts/build.py --help
 ```
 
