@@ -6,11 +6,11 @@
 
 # Installation
 
-[[Installation (Mac)]]
+[[Configuration (Mac)]]
 
-[[Installation (Windows)]]
+[[Configuration (Windows)]]
 
-[[Installation (Linux)]]
+[[Configuration (Linux)]]
 
 [[Compilation]]
 
