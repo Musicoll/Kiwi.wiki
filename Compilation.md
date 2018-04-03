@@ -16,16 +16,8 @@ using -c argument.
 
 ```shell
 $ python ./Scripts/build.py -c Release
-$ python
-usage: build.py [-h] [-c {Debug,Release}] [-t TARGET]
-optional arguments:
-  -h, --help            show this help message and exit
-  -c {Debug,Release}, --configuration {Debug,Release}
-                        the configuration that you wish to build either
-                        Release or Debug
-  -t TARGET, --target TARGET
-                        specify the target to build. By default all targets
-                        are built. ex: build.py -t Tests
+```
+$ python ./Scripts/build.py --help
 ```
 
 Tests are executed as a post build command of aggregated target Tests. To execute tests one can
