@@ -31,6 +31,7 @@ $ echo export KIWI_FLIP_LIB=[flip-dir]/lib/gcc >> ~/.bashrc
 $ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bashrc
 ```
 
+> If you the permanent environment variable close the terminal and reopen it.
 Linux build also relies on other external libraries being installed.
 
 ```shell
@@ -86,6 +87,7 @@ $ echo export KIWI_FLIP_LIB=[flip-dir]/lib/gcc >> ~/.bashrc
 $ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bashrc
 ```
 
+> If you the permanent environment variable close the terminal and reopen it.
 Linux build also relies on other external libraries being installed.
 
 ```shell
