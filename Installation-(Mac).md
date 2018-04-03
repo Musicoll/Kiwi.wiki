@@ -39,7 +39,7 @@ Install **boost 1.63.0** without ssl support. Kiwi build system requires **boost
 
 ```shell
 # extract archive and go to [boost-dir].
-# Build boost staic library.
+# Build boost static library.
 $ ./bootstrap.sh toolset=clang macosx-version-min=10.8 architecture=combined link=static
 $ ./b2 address-model=32_64 --with-system stage
 
@@ -49,7 +49,7 @@ $ set KIWI_BOOST_LIB=[boost-dir]/stage/lib
 
 # If you want to permanently set variables use following lines instead.
 $ echo export KIWI_BOOST_INCLUDE=[bost-dir] >> ~/bash_profile
-$ echo export KIWI_BOOST_LIB=[bost-dir]/lib >> ~/bash_profile
+$ echo export KIWI_BOOST_LIB=[bost-dir]/stage/lib >> ~/bash_profile
 ```
 
 
