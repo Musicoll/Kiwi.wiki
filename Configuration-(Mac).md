@@ -48,8 +48,8 @@ $ set KIWI_BOOST_INLCUDE=[boost-dir]
 $ set KIWI_BOOST_LIB=[boost-dir]/stage/lib
 
 # If you want to permanently set variables use following lines instead.
-$ echo export KIWI_BOOST_INCLUDE=[bost-dir] >> ~/bash_profile
-$ echo export KIWI_BOOST_LIB=[bost-dir]/stage/lib >> ~/bash_profile
+$ echo export KIWI_BOOST_INCLUDE=[bost-dir] >> ~/.bash_profile
+$ echo export KIWI_BOOST_LIB=[bost-dir]/stage/lib >> ~/.bash_profile
 ```
 
 
