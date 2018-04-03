@@ -70,7 +70,7 @@ $ set KIWI_BOOST_LIB=[boost-dir]/stage/lib
 
 # If you want to permanently set variables use following lines instead.
 $ echo export KIWI_BOOST_INCLUDE=[bost-dir] >> ~/.bashrc
-$ echo export KIWI_BOOST_LIB=[bost-dir]/lib >> ~/.bashrc
+$ echo export KIWI_BOOST_LIB=[bost-dir]/stage/lib >> ~/.bashrc
 ```
 
 Kiwi also requires collborative library flip. Same process is used to retrieve flip precompiled libraries and points to them using environment variables. To download current flip-public version for linux please follow this<a href=http://developer.irisate.com.s3-website-us-east-1.amazonaws.com/files/flip-demo-linux-c47e41da05.tar.gz> link </a>.
