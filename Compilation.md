@@ -4,13 +4,10 @@ linux configure generates a makefile.
 
 ```shell
 $ python ./Scripts/configure.py
+```
+For further information on the arguments
+```
 $ python ./Scripts/configure.py --help
-usage: configure.py [-h] [-c {Debug,Release,All}]
-optional arguments:
-  -h, --help              show this help message and exit
-  -c {Debug,Release,All}, --configuration {Debug,Release,All}
-                          the chosen configuration to initialize either Release
-                          or Debug
 ```
 
 Once configured you can either open project in IDE or directly build the application using script build.py.
