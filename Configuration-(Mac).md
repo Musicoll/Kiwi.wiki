@@ -27,6 +27,7 @@ $ echo export KIWI_FLIP_LIB=[flip-dir]/lib >> ~/.bash_profile
 $ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bash_profile
 ```
 
+> If you the permanent environment variable close the terminal and reopen it.
 You should now be able to [compile Kiwi](Compilation).
 
 ---
@@ -66,4 +67,5 @@ $ echo export KIWI_FLIP_LIB=[flip-dir]/lib >> ~/.bash_profile
 $ echo export KIWI_FLIP_INCLUDE=[flip-dir]/include >> ~/.bash_profile
 ```
 
+> If you the permanent environment variable close the terminal and reopen it.
 You should now be able to [compile Kiwi](Compilation).
